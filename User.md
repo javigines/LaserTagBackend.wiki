@@ -18,7 +18,7 @@
 ***
 
 * `/api/deleteUser`
-    >(POST) [[nickname|Objects Estructure#user]]=(nickname).<br>
+    >(POST) [[nickname|Objects Estructure#user]]=(Nickname del jugador).<br>
     Borra el user especificado.
 
 ***
