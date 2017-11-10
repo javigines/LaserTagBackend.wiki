@@ -22,7 +22,7 @@
         "teams" : [{"idGun":"y", "idUser" : "z"},
                    {"idGun":"y", "idUser" : "z"},
                    {"idGun":"y", "idUser" : "z"}],
-        "life": t<br>
+        "life": t
     > Crea un nuevo partido. Devuelve el tiempo de comienzo de partido.
 
 ***
