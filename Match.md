@@ -19,9 +19,9 @@
     t = Vida de los usuarios en la partida.
 
         "time" : "x",
-        "teams" : [{"[[idGun|Objects Estructure#gun]]":"y", "[[idUser|Objects Estructure#user]]" : "z"},
-                   {"[[idGun|Objects Estructure#gun]]":"y", "[[idUser|Objects Estructure#user]]" : "z"},
-                   {"[[idGun|Objects Estructure#gun]]":"y", "[[idUser|Objects Estructure#user]]" : "z"}],
+        "teams" : [{"idGun":"y", "idUser" : "z"},
+                   {"idGun":"y", "idUser" : "z"},
+                   {"idGun":"y", "idUser" : "z"}],
         "life": t<br>
     > Crea un nuevo partido. Devuelve el tiempo de comienzo de partido.
 
