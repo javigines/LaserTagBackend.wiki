@@ -1,5 +1,3 @@
-# Match
-
 
 * `/api/getMatchs`
    >(GET)<br>
