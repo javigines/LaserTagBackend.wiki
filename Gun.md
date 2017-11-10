@@ -1,7 +1,7 @@
 
 * `/api/getGuns`
    >(GET)<br>
-    Devuelve todas los armas existentes en la base de datos. [[Guns Estructure|Objects Estructure#gun]].
+    Devuelve todas los armas existentes en la base de datos. [[Gun Estructure|Objects Estructure#gun]].
 
 ***
 
