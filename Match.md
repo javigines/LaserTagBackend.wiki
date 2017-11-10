@@ -18,11 +18,13 @@
     z = Id usuario.<br>
     t = Vida de los usuarios en la partida.
 
-        "time" : "x",
-        "teams" : [{"idGun":"y", "idUser" : "z"},
+        {
+         "time" : "x",
+         "teams" : [{"idGun":"y", "idUser" : "z"},
                    {"idGun":"y", "idUser" : "z"},
                    {"idGun":"y", "idUser" : "z"}],
-        "life": t
+         "life": t
+        }
     > Crea un nuevo partido. Devuelve el tiempo de comienzo de partido.
 
 ***
