@@ -13,6 +13,7 @@
 
 * `/api/createGun`
    >(POST) [[idGun|Objects Estructure#gun]]=(idGun del arma).<br>
+    [[damage|Objects Estructure#gun]]=(Daño del arma).<br>
     Crea una nueva arma.
 
 ***
