@@ -5,7 +5,7 @@
     + _id
     + time
     + duration
-    + teams _([{"[[idGun|Objects Estructure#gun]]":"y", "[[idUser|Objects Estructure#user]" : "z"},{"[[idGun|Objects Estructure#gun]":"y", "[[idUser|Objects Estructure#user]" : "z"}])_
+    + teams _([{"[[idGun|Objects Estructure#gun]]":"y", "[[idUser|Objects Estructure#user]]" : "z"},{"[[idGun|Objects Estructure#gun]]":"y", "[[idUser|Objects Estructure#user]]" : "z"}])_
 
 ***
 
